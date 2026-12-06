@@ -1594,6 +1594,7 @@
   <ul class="mobile-nav-links">
     <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
     <li><a href="#services" onclick="closeMobileMenu()">Services</a></li>
+    <li><a href="#programmes" onclick="closeMobileMenu()">Programmes</a></li>
     <li><a href="#words" onclick="closeMobileMenu()">Philosophy</a></li>
     <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
   </ul>
@@ -1612,6 +1613,7 @@
     <ul class="nav-links" role="list">
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#programmes">Programmes</a></li>
       <li><a href="#words">Philosophy</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1821,9 +1823,9 @@
             <ellipse cx="11" cy="28" rx="8" ry="4.5" fill="none" stroke="currentColor" stroke-width="1" transform="rotate(-16 11 28)" opacity="0.6"/>
           </svg>
         </div>
-        <h3 class="service-name">Coaching for Women</h3>
+        <h3 class="service-name">Individual Coaching</h3>
         <p class="service-desc">
-          Practical, grounded coaching for women ready to feel lighter, calmer, and more at home in their own lives. Real tools that create lasting, sustainable change.
+          Practical, grounded coaching for women who want to feel lighter, calmer, and more at home in their own lives. Tools to try, at a pace that suits you.
         </p>
         <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
@@ -1841,9 +1843,9 @@
             <ellipse cx="13" cy="30" rx="7.5" ry="4" fill="none" stroke="currentColor" stroke-width="1" transform="rotate(-10 13 30)" opacity="0.6"/>
           </svg>
         </div>
-        <h3 class="service-name">Teen Support (16+)</h3>
+        <h3 class="service-name">Support for Carers</h3>
         <p class="service-desc">
-          A grounded, non-judgmental space for young people navigating identity, school pressure, relationships, and the very real challenge of finding steady ground.
+          For women caring for a family member or partner. Time that is yours, to set down what you carry, look after your own wellbeing, and find ways to settle when it all feels like too much.
         </p>
         <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
@@ -1861,9 +1863,9 @@
             <circle cx="16" cy="24" r="2" fill="currentColor" opacity="0.8"/>
           </svg>
         </div>
-        <h3 class="service-name">Online Sessions</h3>
+        <h3 class="service-name">Online Services</h3>
         <p class="service-desc">
-          Available Australia-wide via secure video. The same warmth, the same depth - wherever you are. No commute, no compromise.
+          Sessions by secure video, wherever you are in Australia or around the world. The same warmth and depth, from your own space.
         </p>
         <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
@@ -1872,24 +1874,36 @@
       </div>
     </div>
 
-    <!-- Calmer Pathways Featured Program -->
-    <div style="margin-top: 64px; background: var(--walnut); border-radius: 16px; overflow: hidden; position: relative;">
-      <video autoplay muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.2;">
-        <source src="video-koala.mp4" type="video/mp4">
-      </video>
-      <div style="position:relative;z-index:1;padding: 48px 40px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
-        <div style="flex: 1; min-width: 280px;">
-          <p class="label-small" style="color: var(--cedar); margin-bottom: 8px;">Featured Program</p>
-          <h3 class="font-heading" style="color: var(--linen); font-size: 2rem; font-weight: 300; margin-bottom: 12px;">Calmer Pathways</h3>
-          <p style="color: var(--drift); font-weight: 300; line-height: 1.7; margin-bottom: 4px;">6-week group program for overwhelmed mums. From depleted to lighter. Body-level work, not mindset hacks.</p>
-          <p style="color: var(--cedar); font-weight: 400; font-size: 0.9rem;">Next cohort: Friday 29 May 2026 - $495</p>
-        </div>
-        <div style="flex-shrink: 0;">
-          <a href="/calmerpathways/" style="display: inline-block; background: var(--cedar); color: var(--linen); padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 0.95rem; letter-spacing: 0.02em;">
-            Learn More
-            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" style="margin-left: 8px;"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <!-- ============================================================
+         PROGRAMMES - to add a programme, copy one programme-card block
+    ============================================================ -->
+    <div id="programmes" style="margin-top: 96px; scroll-margin-top: 100px; position: relative; z-index: 1;">
+      <header class="services-header" style="margin-bottom: 48px;">
+        <p class="label-small reveal">Small online groups</p>
+        <h2 class="services-heading reveal delay-2">Programmes</h2>
+      </header>
+      <div class="programmes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+
+        <!-- Programme: Calmer Pathways -->
+        <div class="service-card featured reveal delay-1">
+          <h3 class="service-name" style="font-size: 1.8rem;">Calmer Pathways</h3>
+          <p class="service-desc">Learn what stress does to your body, and ways you can settle it.</p>
+          <a href="#contact" class="service-link">
+            Enquire
+            <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
+
+        <!-- Programme: Edit Your Life -->
+        <div class="service-card featured reveal delay-2">
+          <h3 class="service-name" style="font-size: 1.8rem;">Edit Your Life</h3>
+          <p class="service-desc">A 4 week vision and clarity programme.</p>
+          <a href="#contact" class="service-link">
+            Enquire
+            <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
       </div>
     </div>
 
