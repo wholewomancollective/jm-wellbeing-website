@@ -17,3 +17,10 @@ create index if not exists jacqui_leads_email_idx on public.jacqui_leads (lower(
 -- this table from the public internet. Only the jacqui-lead function (which uses the
 -- project's own secret key on the server) can add rows.
 alter table public.jacqui_leads enable row level security;
+
+-- Permissions (added 13 Dec 2026). Newer Supabase projects do not give the server key
+-- access to new tables by default, so the function got "permission denied" without this.
+-- Public roles get nothing. The function's server role gets only what it uses.
+revoke all on table public.jacqui_leads from anon, authenticated;
+revoke all on table public.jacqui_leads from service_role;
+grant select, insert, update on table public.jacqui_leads to service_role;
