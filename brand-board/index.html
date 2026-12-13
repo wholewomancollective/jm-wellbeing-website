@@ -4,105 +4,105 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Whole Woman Collective - Nature Brand Board</title>
+<title>The Whole Woman Collective - Brand Board</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* the colours exactly as they are in the website pages (13 December 2026) */
   :root {
-    --yellow: #E9D755; --sage: #85A678; --burnt: #CF724A; --sand: #D6CDBD;
-    --leaf: #2F3721; --cream: #FEFBD9; --burnt-deep: #B4552B; --sage-deep: #4F693E;
-    --paper: #FBF8EC;
+    --earth: #26382F; --deep: #3F5F50; --forest: #4A7A5A; --sage: #6B8F71;
+    --drift: #D4C5A9; --stone: #EDE8E0; --linen: #F7F3ED; --hover: #3D6849;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Work Sans', system-ui, sans-serif; font-weight: 300; color: var(--leaf); background: var(--paper); line-height: 1.6; }
+  body { font-family: 'Work Sans', system-ui, sans-serif; font-weight: 300; color: var(--earth); background: var(--linen); line-height: 1.6; }
   .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 0 40px; }
-  .eyebrow { font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; font-weight: 500; color: var(--sage-deep); }
+  .eyebrow { font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; font-weight: 500; color: var(--sage); }
   h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(2.6rem, 6.4vw, 5.4rem); line-height: 1.02; letter-spacing: -0.01em; }
   h1 em { font-style: italic; font-weight: 300; }
-  h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.7rem); line-height: 1.12; margin: 10px 0 14px; }
-  h2 em { color: var(--burnt-deep); font-style: italic; }
+  h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.7rem); line-height: 1.12; margin: 10px 0 14px; color: var(--deep); }
+  h2 em { color: var(--forest); font-style: italic; }
   p.lead { max-width: 46rem; font-size: 1.04rem; }
   section { padding: 76px 0; position: relative; }
+  .stone { background: var(--stone); }
 
-  /* texture layers: Jacqui's own sand + water photos, never flat colour */
-  .tex { position: relative; overflow: hidden; isolation: isolate; }
-  .tex::before { content: ''; position: absolute; inset: 0; z-index: -1; background: url('img/jacqui-tex-sand.jpg') center / cover; filter: grayscale(1) contrast(1.15) brightness(1.08); mix-blend-mode: multiply; opacity: 0.5; }
-  .tex.water::before { background-image: url('img/jacqui-tex-water.jpg'); opacity: 0.5; }
-  .tex.dark::before { mix-blend-mode: soft-light; opacity: 0.75; filter: grayscale(1) contrast(1.5) brightness(1.3); }
+  /* header - same look as the top of the home page */
+  header.top { position: relative; overflow: hidden; isolation: isolate; color: var(--linen); padding: 110px 0 90px; }
+  header.top img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+  header.top::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(175deg, rgba(38,56,47,0.72) 0%, rgba(63,95,80,0.60) 50%, rgba(38,56,47,0.75) 100%); }
+  header.top .eyebrow { color: var(--drift); }
+  header.top .meta { margin-top: 26px; display: flex; gap: 28px; flex-wrap: wrap; font-size: 0.86rem; color: var(--drift); }
+  .rule { width: 120px; height: 1px; background: var(--drift); margin: 26px 0 22px; }
 
-  /* header */
-  header.top { background: var(--cream); padding: 84px 0 70px; }
-  header.top .meta { margin-top: 26px; display: flex; gap: 28px; flex-wrap: wrap; font-size: 0.86rem; color: #55603f; }
-  .rule { width: 120px; height: 2px; background: var(--yellow); margin: 26px 0 22px; }
-
-  /* mood grid */
-  .mood { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 150px; gap: 14px; margin-top: 34px; }
-  .mood figure { position: relative; overflow: hidden; border-radius: 4px; background: var(--sand); }
+  /* photo grid */
+  .mood { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 140px; gap: 14px; margin-top: 34px; }
+  .mood figure { position: relative; overflow: hidden; border-radius: 4px; background: var(--drift); }
   .mood img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .mood figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; color: #fff; background: linear-gradient(transparent, rgba(20,24,12,0.62)); }
-  .m1 { grid-column: span 5; grid-row: span 3; } .m2 { grid-column: span 4; grid-row: span 2; } .m3 { grid-column: span 3; grid-row: span 3; }
-  .m4 { grid-column: span 4; grid-row: span 2; } .m5 { grid-column: span 3; grid-row: span 2; } .m6 { grid-column: span 2; grid-row: span 2; }
-  .m7 { grid-column: span 3; grid-row: span 2; } .m8 { grid-column: span 4; grid-row: span 1; }
+  .mood figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; color: #fff; background: linear-gradient(transparent, rgba(38,56,47,0.72)); }
+  .w7 { grid-column: span 7; } .w6 { grid-column: span 6; } .w5 { grid-column: span 5; } .w4 { grid-column: span 4; } .w3 { grid-column: span 3; }
+  .h3 { grid-row: span 3; } .h2 { grid-row: span 2; }
 
   /* swatches */
   .swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 34px; }
-  .sw { border-radius: 6px; min-height: 300px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 10px 30px rgba(47,55,33,0.10); }
-  .sw .from { display: flex; align-items: center; gap: 10px; font-size: 0.74rem; letter-spacing: 0.04em; font-weight: 500; }
-  .sw .from img { width: 46px; height: 46px; object-fit: cover; border-radius: 50%; border: 2px solid rgba(255,255,255,0.75); }
-  .sw .name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.9rem; line-height: 1.05; }
+  .sw { border-radius: 6px; min-height: 230px; padding: 22px; display: flex; flex-direction: column; justify-content: flex-end; box-shadow: 0 6px 28px rgba(63,95,80,0.12); }
+  .sw .name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.8rem; line-height: 1.05; }
   .sw .hex { font-weight: 500; letter-spacing: 0.12em; font-size: 0.86rem; margin-top: 6px; }
   .sw .use { font-size: 0.82rem; margin-top: 10px; max-width: 16rem; }
-  .sw.light { color: var(--leaf); } .sw.onwhite { color: #fff; }
-  .anchors { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 18px; }
-  .anchors .sw { min-height: 178px; } .anchors .sw .name { font-size: 1.6rem; }
-
-  /* flat vs textured */
-  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 30px; }
-  .panel { border-radius: 6px; min-height: 250px; padding: 30px; display: flex; flex-direction: column; justify-content: flex-end; }
-  .panel .tag { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; margin-bottom: 8px; }
-  .panel .big { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; line-height: 1.1; }
+  .sw.dark { color: var(--linen); }
+  .small-note { font-size: 0.84rem; margin-top: 18px; max-width: 46rem; }
 
   /* sample website pieces */
-  .sample-hero { border-radius: 6px; overflow: hidden; position: relative; min-height: 430px; display: flex; align-items: flex-end; margin-top: 30px; }
+  .sample-hero { border-radius: 6px; overflow: hidden; position: relative; min-height: 440px; display: flex; align-items: center; justify-content: center; text-align: center; margin-top: 30px; }
   .sample-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .sample-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(47,55,33,0.78) 0%, rgba(47,55,33,0.42) 48%, rgba(47,55,33,0.05) 100%); }
-  .sample-hero .inner { position: relative; z-index: 2; padding: 46px; color: #fff; max-width: 40rem; }
-  .sample-hero .inner .eyebrow { color: var(--yellow); }
+  .sample-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(175deg, rgba(38,56,47,0.72) 0%, rgba(63,95,80,0.60) 50%, rgba(38,56,47,0.75) 100%); }
+  .sample-hero .inner { position: relative; z-index: 2; padding: 46px; color: var(--linen); max-width: 40rem; }
+  .sample-hero .inner .eyebrow { color: var(--drift); }
   .sample-hero h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.02; margin: 12px 0 14px; }
   .btn { display: inline-block; padding: 14px 26px; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; border-radius: 3px; text-decoration: none; }
-  .btn.y { background: var(--yellow); color: var(--leaf); } .btn.o { background: var(--burnt-deep); color: #fff; } .btn.line { border: 1px solid rgba(255,255,255,0.7); color: #fff; margin-left: 10px; }
+  .btn.f { background: var(--forest); color: var(--linen); } .btn.line { border: 1px solid rgba(247,243,237,0.7); color: var(--linen); margin-left: 10px; }
   .sample-row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; margin-top: 22px; }
   .card { border-radius: 6px; padding: 40px; }
-  .card h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 2rem; line-height: 1.1; margin: 10px 0 12px; }
-  .card .bar { width: 64px; height: 3px; background: var(--burnt); margin-bottom: 18px; }
+  .card h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 2rem; line-height: 1.1; margin: 10px 0 12px; color: var(--deep); }
+  .card .bar { width: 64px; height: 1px; background: var(--drift); margin-bottom: 18px; }
   .quote { color: #fff; position: relative; overflow: hidden; display: flex; align-items: flex-end; min-height: 300px; }
   .quote img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .quote::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 20%, rgba(40,22,16,0.72)); }
-  .quote p { position: relative; z-index: 2; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.6rem; line-height: 1.25; }
+  .quote::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 20%, rgba(38,56,47,0.78)); }
+  .quote p { position: relative; z-index: 2; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.7rem; line-height: 1.2; }
 
-  /* mix bar + options */
-  .mix { display: flex; height: 64px; border-radius: 6px; overflow: hidden; margin-top: 26px; box-shadow: 0 10px 30px rgba(47,55,33,0.10); }
-  .mix div { display: flex; align-items: center; justify-content: center; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; }
+  /* mix bar + rules */
+  .mix { display: flex; height: 64px; border-radius: 6px; overflow: hidden; margin-top: 26px; box-shadow: 0 6px 28px rgba(63,95,80,0.12); }
+  .mix div { display: flex; align-items: center; justify-content: center; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; }
   .rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
-  .rules div { border-top: 2px solid var(--yellow); padding-top: 14px; font-size: 0.93rem; }
-  .rules strong { font-weight: 500; display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.35rem; margin-bottom: 4px; }
+  .rules div { border-top: 1px solid var(--drift); padding-top: 14px; font-size: 0.93rem; }
+  .rules strong { font-weight: 500; display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.35rem; margin-bottom: 4px; color: var(--deep); }
+
+  /* earlier sets */
   .options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
-  .opt { background: #fff; border-radius: 6px; padding: 22px; box-shadow: 0 10px 30px rgba(47,55,33,0.08); }
+  .opt { background: #fff; border-radius: 6px; padding: 22px; box-shadow: 0 6px 28px rgba(63,95,80,0.08); }
   .opt .chips { display: flex; height: 120px; border-radius: 4px; overflow: hidden; margin: 14px 0 12px; }
-  .opt .chips div { flex: 1; display: flex; align-items: flex-end; padding: 8px 6px; font-size: 0.62rem; letter-spacing: 0.06em; font-weight: 500; }
-  .opt h5 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem; font-weight: 400; }
-  .opt p { font-size: 0.86rem; }
-  .pick { display: inline-block; background: var(--yellow); color: var(--leaf); font-size: 0.64rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; padding: 4px 10px; border-radius: 20px; margin-left: 8px; vertical-align: middle; }
-  footer { padding: 46px 0 70px; font-size: 0.84rem; color: #55603f; }
+  .opt .chips div { flex: 1; display: flex; align-items: flex-end; padding: 8px 6px; font-size: 0.62rem; letter-spacing: 0.06em; font-weight: 500; color: var(--earth); }
+  .opt h5 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.4rem; font-weight: 400; }
+  .opt p { font-size: 0.84rem; }
+  .pick { display: inline-block; background: var(--forest); color: var(--linen); font-size: 0.64rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; padding: 4px 10px; border-radius: 20px; margin-left: 8px; vertical-align: middle; }
+  .suggest { background: #fff; border-radius: 6px; padding: 34px 36px; margin-top: 30px; border-top: 3px solid var(--forest); box-shadow: 0 6px 28px rgba(63,95,80,0.08); }
+  .suggest h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.15; margin: 8px 0 18px; color: var(--deep); }
+  .suggest h4 em { color: var(--forest); }
+  .suggest-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 34px; }
+  .suggest-grid p { font-size: 0.93rem; margin-bottom: 12px; }
+  .suggest-grid strong { font-weight: 500; color: var(--deep); }
+  .btn.old { background: var(--forest); color: var(--earth); }
+  .btn-compare { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 16px; }
+  .btn-compare > div { display: flex; flex-direction: column; gap: 8px; }
+  .btn-compare span { font-size: 0.76rem; color: var(--sage); }
+  footer { background: var(--earth); color: var(--drift); padding: 46px 0 60px; font-size: 0.84rem; }
 
   @media (max-width: 860px) {
     .wrap { padding: 0 20px; } section { padding: 54px 0; }
     .mood { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; }
-    .mood figure { grid-column: span 1 !important; grid-row: span 1 !important; } .mood .m1, .mood .m8 { grid-column: span 2 !important; }
-    .swatches, .anchors { grid-template-columns: repeat(2, 1fr); } .sw { min-height: 240px; padding: 16px; } .sw .name { font-size: 1.5rem; }
-    .compare, .sample-row, .rules, .options { grid-template-columns: 1fr; }
+    .mood figure { grid-column: span 1 !important; grid-row: span 1 !important; } .mood .wide { grid-column: span 2 !important; }
+    .swatches { grid-template-columns: repeat(2, 1fr); } .sw { min-height: 190px; padding: 16px; } .sw .name { font-size: 1.45rem; }
+    .sample-row, .rules, .options, .suggest-grid { grid-template-columns: 1fr; }
     .sample-hero .inner { padding: 26px; } .btn.line { margin: 10px 0 0 0; }
     .mix div { font-size: 0.5rem; letter-spacing: 0.04em; }
   }
@@ -110,106 +110,99 @@
 </head>
 <body>
 
-<header class="top tex">
+<header class="top">
+  <img src="../hero-eagleby.jpg" alt="">
   <div class="wrap">
-    <p class="eyebrow">Nature brand board &nbsp;&middot;&nbsp; first look</p>
+    <p class="eyebrow">Brand board &nbsp;&middot;&nbsp; matches the website</p>
     <div class="rule"></div>
-    <h1>Whole Woman <em>Collective</em></h1>
-    <p class="lead" style="margin-top:22px;">Bright yellow, sage green, burnt orange and sand beige. The colours on this page come from Jacqui's own nature photos, and every textured background is her own sand or sea sitting behind the colour.</p>
-    <div class="meta"><span>Founder: Jacqui McGregor</span><span>Prepared 21 November 2026</span><span>All photos: Jacqui's own</span></div>
+    <h1>The Whole Woman <em>Collective</em></h1>
+    <p class="lead" style="margin-top:22px;">Deep greens, warm linen and drift sand, with Jacqui's own photos carrying the colour. This board shows the colours, photos and words as they are on the home page, Calmer Pathways and Edit Your Life.</p>
+    <div class="meta"><span>Founder: Jacqui McGregor</span><span>Updated 13 December 2026</span><span>All photos: Jacqui's own</span></div>
   </div>
 </header>
 
 <section>
   <div class="wrap">
     <p class="eyebrow">The feeling</p>
-    <h2>Shore, sunset and <em>yellow in the light.</em></h2>
-    <p class="lead">These are photos Jacqui took herself. They set the mood for the site: water coming in over sand, warm evening sky, yellow flowers and soft green.</p>
+    <h2>River, coast and <em>quiet places to sit.</em></h2>
+    <p class="lead">These are the photos on the website now, all Jacqui's own: still water, open coast, the Dorrigo ranges, a bench by the lake, a path through the bush and flowers in the light.</p>
     <div class="mood">
-      <figure class="m1"><img src="img/jacqui-yellow-coast.jpg" alt="Yellow coastal flowers in soft light"><figcaption>Yellow by the sea</figcaption></figure>
-      <figure class="m2"><img src="img/jacqui-sunset-sea-wide.jpg" alt="Orange sunset over the sea"><figcaption>Burnt orange sky</figcaption></figure>
-      <figure class="m3"><img src="img/jacqui-shore-sand.jpg" alt="Waves coming in over wet sand"><figcaption>Water over sand</figcaption></figure>
-      <figure class="m4"><img src="img/jacqui-sage-dusk.jpg" alt="Soft green plants at dusk"><figcaption>Sage at dusk</figcaption></figure>
-      <figure class="m5"><img src="img/jacqui-yellow-blooms.jpg" alt="Bright yellow flowers"><figcaption>Bright yellow</figcaption></figure>
-      <figure class="m6"><img src="img/jacqui-shore-cove.jpg" alt="Small cove with waves on sand"><figcaption>Quiet cove</figcaption></figure>
-      <figure class="m7"><img src="img/jacqui-sunset-sea-tall.jpg" alt="Sunset reflecting on the water"><figcaption>Evening water</figcaption></figure>
-      <figure class="m8"><img src="img/wattle-2.jpg" alt="Golden wattle against blue sky"><figcaption>The moving wattle stays</figcaption></figure>
+      <figure class="w7 h3 wide"><img src="../hero-eagleby.jpg" alt="River and mangroves at Eagleby"><figcaption>Home page top - Eagleby river</figcaption></figure>
+      <figure class="w5 h3"><img src="../mood-smokey-cape.jpg" alt="Smokey Cape"><figcaption>Home - Smokey Cape</figcaption></figure>
+      <figure class="w4 h2"><img src="../calmerpathways/hero-dorrigo-fence.jpg" alt="View over Dorrigo" style="object-position:center 60%;"><figcaption>Calmer Pathways and Edit Your Life top - Dorrigo</figcaption></figure>
+      <figure class="w4 h2"><img src="../cta-swr-seat.jpg" alt="Seat at South West Rocks"><figcaption>Edit Your Life - South West Rocks seat</figcaption></figure>
+      <figure class="w4 h2"><img src="../calmerpathways/nature-lake-bench.jpg" alt="Bench by the lake"><figcaption>Calmer Pathways - lake bench</figcaption></figure>
+      <figure class="w4 h2"><img src="../cta-lennox.jpg" alt="Beach and headland at Lennox Head" style="object-position:center 80%;"><figcaption>Home - Lennox beach view</figcaption></figure>
+      <figure class="w4 h2"><img src="../calmerpathways/coast-south-west-rocks.jpg" alt="Coast at South West Rocks"><figcaption>Calmer Pathways - South West Rocks coast</figcaption></figure>
+      <figure class="w4 h2 wide"><img src="../edit-your-life/coast-sparkling-sea.jpg" alt="Sparkling sea"><figcaption>Edit Your Life - sparkling sea</figcaption></figure>
+      <figure class="w4 h2"><img src="../gallery-sunflower.jpg" alt="Sunflower" style="object-position:center 47%;"><figcaption>Home strip - sunflower</figcaption></figure>
+      <figure class="w4 h2"><img src="../gallery-bush-path.jpg" alt="Bush path" style="object-position:center 55%;"><figcaption>Home strip - bush path</figcaption></figure>
+      <figure class="w4 h2 wide"><img src="../gallery-white-flowers.jpg" alt="White flowers" style="object-position:center 60%;"><figcaption>Home strip - white flowers</figcaption></figure>
     </div>
+    <p class="small-note">Photos of Jacqui herself are also on each page, in the About and Hi, I'm Jacqui sections. They are kept off this board on purpose.</p>
   </div>
 </section>
 
-<section style="background:#fff;">
+<section class="stone">
   <div class="wrap">
-    <p class="eyebrow">Suggested colours <span class="pick">Recommended</span></p>
-    <h2>Shore and Wattle. <em>Four colours, two anchors.</em></h2>
-    <p class="lead">Each swatch shows the photo the colour came from. The sand texture behind each one is from Jacqui's beach photo.</p>
+    <p class="eyebrow">The colours <span class="pick">Chosen - Option A</span></p>
+    <h2>Deep greens and <em>warm neutrals.</em></h2>
+    <p class="lead">These are the exact colour codes in the website pages. Greens for the words and the dark sections, linen and stone for the light ones, drift sand for the small quiet details.</p>
     <div class="swatches">
-      <div class="sw tex light" style="background-color: var(--yellow);">
-        <div class="from"><img src="img/jacqui-yellow-blooms.jpg" alt=""><span>From the yellow flowers</span></div>
-        <div><div class="name">Wattle Yellow</div><div class="hex">#E9D755</div><div class="use">Buttons, highlights and the moments you want people to look at first.</div></div>
-      </div>
-      <div class="sw tex light" style="background-color: var(--sage);">
-        <div class="from"><img src="img/jacqui-yellow-daisy.jpg" alt=""><span>From the leaves</span></div>
-        <div><div class="name">Sage Green</div><div class="hex">#85A678</div><div class="use">Calm sections, labels and soft backgrounds.</div></div>
-      </div>
-      <div class="sw tex light" style="background-color: var(--burnt);">
-        <div class="from"><img src="img/jacqui-sunset-sea-wide.jpg" alt=""><span>From the sunset</span></div>
-        <div><div class="name">Burnt Orange</div><div class="hex">#CF724A</div><div class="use">Warm accents, lines and headings in large type. Used in small amounts.</div></div>
-      </div>
-      <div class="sw tex light" style="background-color: var(--sand);">
-        <div class="from"><img src="img/jacqui-stone-flower.jpg" alt=""><span>From sand and stone</span></div>
-        <div><div class="name">Sand Beige</div><div class="hex">#D6CDBD</div><div class="use">The main background. Most of the site sits on this.</div></div>
-      </div>
+      <div class="sw dark" style="background: var(--earth);"><div class="name">Dark Earth</div><div class="hex">#26382F</div><div class="use">Body text, the darkest sections and the footer.</div></div>
+      <div class="sw dark" style="background: var(--deep);"><div class="name">Deep Green</div><div class="hex">#3F5F50</div><div class="use">Headings and the deep green sections.</div></div>
+      <div class="sw dark" style="background: var(--forest);"><div class="name">Forest</div><div class="hex">#4A7A5A</div><div class="use">Buttons (with Warm Linen writing), links and the words you want to lift.</div></div>
+      <div class="sw dark" style="background: var(--sage);"><div class="name">Sage</div><div class="hex">#6B8F71</div><div class="use">Small labels, button hover and soft accents.</div></div>
+      <div class="sw" style="background: var(--drift);"><div class="name">Drift Sand</div><div class="hex">#D4C5A9</div><div class="use">Fine lines, borders and soft writing on dark green.</div></div>
+      <div class="sw" style="background: var(--stone);"><div class="name">Stone</div><div class="hex">#EDE8E0</div><div class="use">Alternate light sections and date panels.</div></div>
+      <div class="sw" style="background: var(--linen); box-shadow: inset 0 0 0 1px var(--drift), 0 6px 28px rgba(63,95,80,0.12);"><div class="name">Warm Linen</div><div class="hex">#F7F3ED</div><div class="use">The main background, and writing on dark sections. Never pure white.</div></div>
+      <div class="sw dark" style="background: var(--hover);"><div class="name">Pressed Green</div><div class="hex">#3D6849</div><div class="use">Button colour when touched, on Calmer Pathways and Edit Your Life.</div></div>
     </div>
-    <div class="anchors">
-      <div class="sw tex dark onwhite" style="background-color: var(--leaf);"><div class="from"><span>Anchor, from the dark leaves</span></div><div><div class="name">Deep Leaf</div><div class="hex">#2F3721</div><div class="use">All body text, and dark sections.</div></div></div>
-      <div class="sw tex light" style="background-color: var(--cream);"><div class="from"><span>Anchor, from the evening sky</span></div><div><div class="name">Soft Cream</div><div class="hex">#FEFBD9</div><div class="use">Light sections and cards.</div></div></div>
-      <div class="sw tex dark onwhite" style="background-color: var(--burnt-deep);"><div class="from"><span>Deeper shade of the orange</span></div><div><div class="name">Deep Burnt Orange</div><div class="hex">#B4552B</div><div class="use">Orange buttons and small orange text.</div></div></div>
-      <div class="sw tex dark onwhite" style="background-color: var(--sage-deep);"><div class="from"><span>Deeper shade of the sage</span></div><div><div class="name">Deep Sage</div><div class="hex">#4F693E</div><div class="use">Sage buttons and small sage text.</div></div></div>
-    </div>
+    <p class="small-note">The home page uses #EDE7DC for one light section, a hair away from Stone. Inside the website code some greens still carry old names (walnut, cedar, gold). The colours themselves are the ones shown here.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <p class="eyebrow">Texture behind the colour</p>
-    <h2>Same colour, <em>two very different feelings.</em></h2>
-    <p class="lead">On the left the colour sits flat. On the right the same colour has Jacqui's sand or sea behind it, so it feels like a real surface.</p>
-    <div class="compare">
-      <div class="panel" style="background: var(--sand);"><div class="tag">Flat</div><div class="big">Sand Beige on its own</div></div>
-      <div class="panel tex" style="background-color: var(--sand);"><div class="tag">With her sand behind it</div><div class="big">Sand Beige with texture</div></div>
-      <div class="panel" style="background: var(--yellow);"><div class="tag">Flat</div><div class="big">Wattle Yellow on its own</div></div>
-      <div class="panel tex" style="background-color: var(--yellow);"><div class="tag">With her sand behind it</div><div class="big">Wattle Yellow with texture</div></div>
-      <div class="panel" style="background: var(--leaf); color:#fff;"><div class="tag" style="color:var(--yellow);">Flat</div><div class="big">Deep Leaf on its own</div></div>
-      <div class="panel tex water dark" style="background-color: var(--leaf); color:#fff;"><div class="tag" style="color:var(--yellow);">With her evening sea behind it</div><div class="big">Deep Leaf with texture</div></div>
+    <p class="eyebrow">The words that go with the colours</p>
+    <h2>Name, line and <em>tagline.</em></h2>
+    <div class="rules">
+      <div><strong>The Whole Woman Collective</strong>Counselling and coaching for women at every age and stage.</div>
+      <div><strong>The message</strong>You are more than all the roles you carry.</div>
+      <div><strong>The tagline</strong><em>One step at a time.</em></div>
+    </div>
+    <div class="rules">
+      <div><strong>Headings</strong>Cormorant Garamond, light and regular, with italic for the few words you want to lift.</div>
+      <div><strong>Reading text</strong>Work Sans, light, in Dark Earth.</div>
+      <div><strong>Logo</strong>Her brushed ens&#333; in soft sage, with The Whole Woman above and COLLECTIVE below.</div>
     </div>
   </div>
 </section>
 
-<section style="background:#fff;">
+<section class="stone">
   <div class="wrap">
-    <p class="eyebrow">How it could look on the website</p>
+    <p class="eyebrow">How it looks on the website</p>
     <h2>The colours <em>in use.</em></h2>
     <div class="sample-hero">
-      <img src="img/wattle-2.jpg" alt="Golden wattle">
+      <img src="../hero-eagleby.jpg" alt="River and mangroves at Eagleby">
       <div class="inner">
         <p class="eyebrow">Counselling &amp; Coaching &nbsp;&middot;&nbsp; Australia</p>
-        <h3>Whole Woman Collective</h3>
+        <h3>The Whole Woman Collective</h3>
         <p class="serif" style="font-style:italic; font-size:1.45rem; margin-bottom:24px;">Come home to yourself.</p>
-        <a class="btn y" href="#">Book a session</a><a class="btn line" href="#">Meet Jacqui</a>
+        <a class="btn f" href="#">Book a session</a><a class="btn line" href="#">Meet Jacqui</a>
       </div>
     </div>
     <div class="sample-row">
-      <div class="card tex" style="background-color: var(--sand);">
-        <p class="eyebrow">About Jacqui &nbsp;&middot;&nbsp; Founder</p>
-        <h4>Where compassion meets <em style="color:var(--burnt-deep);">practical wisdom.</em></h4>
+      <div class="card" style="background: var(--linen);">
+        <p class="eyebrow">From the home page</p>
+        <h4>Practical tools. <em style="color:var(--forest);">One step at a time.</em></h4>
         <div class="bar"></div>
-        <p style="max-width:30rem; margin-bottom:22px;">Sand in the background, sage for the small label, burnt orange for the line and the words you want to lift, yellow for the button.</p>
-        <a class="btn y" href="#">Book a session</a>
+        <p style="max-width:30rem; margin-bottom:22px;">Linen behind, sage for the small label, deep green for the heading, forest for the words you want to lift and for the button.</p>
+        <a class="btn f" href="#">Book a session</a>
       </div>
       <div class="card quote">
-        <img src="img/jacqui-sunset-sea-tall.jpg" alt="Sunset on the water">
-        <p>"You are already the expert on your own life."</p>
+        <img src="../cta-lennox.jpg" alt="Beach and headland at Lennox Head" style="object-position:center 80%;">
+        <p>You are <em>more</em> than all<br>the roles you carry.</p>
       </div>
     </div>
   </div>
@@ -218,42 +211,63 @@
 <section>
   <div class="wrap">
     <p class="eyebrow">How much of each</p>
-    <h2>Mostly sand, <em>yellow where it counts.</em></h2>
+    <h2>Mostly linen and stone, <em>green where it counts.</em></h2>
+    <p class="lead">A rough guide from the pages as they are, not an exact measure.</p>
     <div class="mix">
-      <div class="tex" style="flex:50; background-color:var(--sand);">Sand 50%</div>
-      <div style="flex:18; background:var(--cream);">Cream 18%</div>
-      <div style="flex:14; background:var(--sage);">Sage 14%</div>
-      <div style="flex:8; background:var(--yellow);">Yellow 8%</div>
-      <div style="flex:5; background:var(--burnt); color:#fff;">Orange</div>
-      <div style="flex:5; background:var(--leaf); color:#fff;">Leaf</div>
+      <div style="flex:38; background:var(--linen);">Linen</div>
+      <div style="flex:18; background:var(--stone);">Stone</div>
+      <div style="flex:16; background:var(--earth); color:var(--linen);">Dark Earth</div>
+      <div style="flex:12; background:var(--deep); color:var(--linen);">Deep Green</div>
+      <div style="flex:7; background:var(--sage); color:var(--linen);">Sage</div>
+      <div style="flex:5; background:var(--forest); color:var(--linen);">Forest</div>
+      <div style="flex:4; background:var(--drift);">Drift</div>
     </div>
     <div class="rules">
-      <div><strong>Yellow is for looking</strong>Buttons and highlights, always with Deep Leaf writing on top. Yellow writing on a light background is too hard to read, so yellow words only go on dark backgrounds.</div>
-      <div><strong>Orange is the spice</strong>Lines, small shapes and large headings. For orange buttons or small orange words, use the deeper orange so the writing stays easy to read.</div>
-      <div><strong>Nothing sits flat</strong>Every coloured area gets her sand or sea behind it at a low strength, and photos get a soft colour overlay so the writing on top stays clear.</div>
+      <div><strong>Photos carry the colour</strong>Big photos of her own places sit behind the headings, under a soft deep green wash so the writing stays clear.</div>
+      <div><strong>Forest is for looking</strong>Buttons and the few words you want people to notice. Buttons have Warm Linen writing on Forest, and turn Sage when touched.</div>
+      <div><strong>Drift sand for the details</strong>Thin lines, borders and soft writing on dark green. Never large blocks of text.</div>
     </div>
   </div>
 </section>
 
-<section style="background:#fff;">
+<section class="stone">
   <div class="wrap">
     <p class="eyebrow">Three ways to turn the dial</p>
-    <h2>Same four colours, <em>softer or bolder.</em></h2>
+    <h2>Same greens, <em>softer or bolder.</em></h2>
+    <p class="lead">Each set has the same five parts: button green, sage, sand, linen and the dark green for writing. Jacqui chose A on 13 December 2026. It is the colour scheme for the website and everything new.</p>
     <div class="options">
       <div class="opt">
-        <h5>A. Shore and Wattle <span class="pick">Recommended</span></h5>
-        <div class="chips"><div style="background:#E9D755;">#E9D755</div><div style="background:#85A678;">#85A678</div><div style="background:#CF724A;">#CF724A</div><div style="background:#D6CDBD;">#D6CDBD</div><div style="background:#2F3721; color:#fff;">#2F3721</div></div>
-        <p>The colours exactly as they appear in her photos. Bright and warm, still calm.</p>
+        <h5>A. River and Linen <span class="pick">Chosen</span></h5>
+        <div class="chips"><div style="background:#4A7A5A; color:#fff;">#4A7A5A</div><div style="background:#6B8F71; color:#fff;">#6B8F71</div><div style="background:#D4C5A9;">#D4C5A9</div><div style="background:#F7F3ED;">#F7F3ED</div><div style="background:#26382F; color:#fff;">#26382F</div></div>
+        <p>The colours exactly as they are on the website. Calm, grounded and clear, with enough depth for the writing to stand out.</p>
       </div>
       <div class="opt">
-        <h5>B. Soft Morning</h5>
-        <div class="chips"><div style="background:#F0DE8A;">#F0DE8A</div><div style="background:#A1A38B;">#A1A38B</div><div style="background:#E0A675;">#E0A675</div><div style="background:#E6DCCB;">#E6DCCB</div><div style="background:#43413C; color:#fff;">#43413C</div></div>
-        <p>Butter yellow, grey sage and peach in place of orange. Gentler and quieter. The yellow is less bright.</p>
+        <h5>B. Soft Mist</h5>
+        <div class="chips"><div style="background:#6E8F76; color:#fff;">#6E8F76</div><div style="background:#93A895;">#93A895</div><div style="background:#E0D6C2;">#E0D6C2</div><div style="background:#FAF7F2;">#FAF7F2</div><div style="background:#3A4A42; color:#fff;">#3A4A42</div></div>
+        <p>Greyer, lighter greens and paler sand. Gentler and quieter, like early morning by the water. The dark green is softer too.</p>
       </div>
       <div class="opt">
-        <h5>C. Sunset Bold</h5>
-        <div class="chips"><div style="background:#DAC43E;">#DAC43E</div><div style="background:#637C54; color:#fff;">#637C54</div><div style="background:#B4552B; color:#fff;">#B4552B</div><div style="background:#B1977C;">#B1977C</div><div style="background:#252418; color:#fff;">#252418</div></div>
-        <p>Gold yellow, deeper sage, deep burnt orange and wet sand. Stronger and more dramatic.</p>
+        <h5>C. Deep Forest</h5>
+        <div class="chips"><div style="background:#3C6B4B; color:#fff;">#3C6B4B</div><div style="background:#557A5C; color:#fff;">#557A5C</div><div style="background:#C9B58F;">#C9B58F</div><div style="background:#F3EDE2;">#F3EDE2</div><div style="background:#1C2A23; color:#fff;">#1C2A23</div></div>
+        <p>Deeper greens, warmer sand and a near-black green for writing. Stronger and richer, like the bush in late afternoon.</p>
+      </div>
+    </div>
+    <div class="suggest">
+      <p class="eyebrow">Chosen 13 December 2026</p>
+      <h4>A, River and Linen, <em>with linen writing on the buttons.</em></h4>
+      <div class="suggest-grid">
+        <div>
+          <p><strong>Why A.</strong> It is calm and grounded, it sits well with your river, coast and bush photos, and it is already on all three pages. You like it, and it does the job.</p>
+          <p><strong>Why not B.</strong> Soft Mist is lovely to look at, but the greens are too pale for writing. Labels and button words would be hard to read, especially on a phone or for older eyes.</p>
+          <p><strong>Why not C.</strong> Deep Forest reads very clearly, but it is heavier. It would make the site feel darker and less light-filled than you are now.</p>
+        </div>
+        <div>
+          <p><strong>The button change.</strong> The button words used to be dark green on the Forest green, which was hard to read. They are now Warm Linen on every page, so they read clearly, and every colour stays the same.</p>
+          <div class="btn-compare">
+            <div><a class="btn old" href="#">Book a session</a><span>Before - hard to read</span></div>
+            <div><a class="btn f" href="#">Book a session</a><span>Now - clear</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -261,7 +275,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Photos on this board are Jacqui's own, from her shared Nature Photos folder. The wattle image is a still from the moving wattle already at the top of her website. Fonts match her current site: Cormorant Garamond for headings, Work Sans for reading text.</p>
+    <p>All photos on this board are Jacqui's own and are used on her website. Colour codes are taken straight from the website pages as they stood on 13 December 2026. Fonts match the site: Cormorant Garamond for headings, Work Sans for reading text. This is a private working page, not linked from the site.</p>
   </div>
 </footer>
 

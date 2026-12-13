@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Your Life - 4-Week Group Programme | The Whole Woman Collective</title>
+  <meta name="description" content="Edit Your Life is a 4 week vision and clarity programme for women at any age or stage of life. Four Saturday mornings in a small online group. Next group: Saturdays 29 May to 19 June 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --walnut:       #3F5F50;
+      --sage:         #6B8F71;
+      --forest:       #4A7A5A;
+      --cream:        #F7F3ED;
+      --dark-earth:   #26382F;
+      --drift-sand:   #D4C5A9;
+      --white:        #FFFFFF;
+
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'Work Sans', system-ui, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--dark-earth);
+      background-color: var(--cream);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ============================================================
+       GRAIN OVERLAY
+    ============================================================ */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.025;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-size: 200px 200px;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY SYSTEM
+    ============================================================ */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); }
+    h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
+    h3 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    h4 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 500; }
+
+    p {
+      font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+      line-height: 1.8;
+      max-width: 64ch;
+    }
+
+    a {
+      color: var(--sage);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--forest);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* ============================================================
+       UTILITY CLASSES
+    ============================================================ */
+    .label {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .container--narrow {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 5rem 0;
+    }
+
+    .section--tight {
+      padding: 3.5rem 0;
+    }
+
+    .divider {
+      width: 48px;
+      height: 1px;
+      background-color: var(--drift-sand);
+      margin: 1.5rem 0;
+    }
+
+    .divider--center {
+      margin: 1.5rem auto;
+    }
+
+    .divider--sage {
+      background-color: var(--sage);
+      opacity: 0.5;
+    }
+
+    /* ============================================================
+       BUTTONS
+    ============================================================ */
+    .btn {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      padding: 0.9rem 2.4rem;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      border: none;
+    }
+
+    .btn--primary {
+      background-color: var(--forest);
+      color: var(--cream);
+    }
+
+    .btn--primary:hover {
+      background-color: #3d6849;
+      color: var(--cream);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(74, 122, 90, 0.25);
+    }
+
+    .btn--outline-light {
+      background-color: transparent;
+      color: var(--cream);
+      border: 1px solid rgba(247, 243, 237, 0.5);
+    }
+
+    .btn--outline-light:hover {
+      background-color: rgba(247, 243, 237, 0.1);
+      color: var(--cream);
+      border-color: var(--cream);
+    }
+
+    /* ============================================================
+       NAV
+    ============================================================ */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: transparent;
+      transition: background 0.35s ease, padding 0.35s ease;
+    }
+
+    .nav.scrolled {
+      background: rgba(63,95,80, 0.96);
+      backdrop-filter: blur(6px);
+      padding: 0.65rem 1.5rem;
+    }
+
+    .nav__brand {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      font-size: 1.1rem;
+      color: var(--cream);
+      letter-spacing: 0.03em;
+    }
+
+    .nav__brand:hover {
+      color: var(--drift-sand);
+    }
+
+    .nav__cta {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cream);
+      border: 1px solid rgba(247, 243, 237, 0.4);
+      padding: 0.45rem 1.1rem;
+      border-radius: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .nav__cta:hover {
+      background: rgba(247, 243, 237, 0.12);
+      color: var(--cream);
+      border-color: rgba(247, 243, 237, 0.75);
+    }
+
+    /* ============================================================
+       HERO - VIDEO BACKGROUND
+    ============================================================ */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: url('../calmerpathways/wattle-hero.jpg') center center / cover no-repeat var(--walnut);
+    }
+
+    .hero__video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    /* Hide Safari/iOS native play button on autoplay-blocked videos */
+    video::-webkit-media-controls-panel,
+    video::-webkit-media-controls-start-playback-button,
+    video::-webkit-media-controls {
+      display: none !important;
+      -webkit-appearance: none !important;
+    }
+
+    .hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(38,56,47, 0.48) 0%,
+        rgba(63,95,80, 0.62) 50%,
+        rgba(38,56,47, 0.72) 100%
+      );
+    }
+
+    .hero__content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 7rem 1.5rem 4rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero__date-badge {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--drift-sand);
+      border: 1px solid rgba(212, 197, 169, 0.45);
+      padding: 0.45rem 1rem;
+      border-radius: 2px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero__heading {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      line-height: 1.1;
+      color: var(--cream);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero__heading em {
+      font-style: italic;
+      color: var(--drift-sand);
+    }
+
+    .hero__sub {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      color: rgba(247, 243, 237, 0.82);
+      margin-bottom: 2.5rem;
+      max-width: 54ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero__actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .hero__scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: rgba(247, 243, 237, 0.5);
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      animation: scrollBounce 2.5s ease-in-out infinite;
+    }
+
+    .hero__scroll svg {
+      width: 16px;
+      height: 16px;
+      stroke: rgba(247, 243, 237, 0.5);
+    }
+
+    @keyframes scrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(5px); }
+    }
+
+    /* ============================================================
+       IS THIS YOU SECTION
+    ============================================================ */
+    .is-this-you {
+      background-color: var(--cream);
+      padding: 5.5rem 0;
+    }
+
+    .is-this-you__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .is-this-you__text .label {
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .is-this-you__text h2 {
+      color: var(--walnut);
+      margin-bottom: 1.25rem;
+    }
+
+    .is-this-you__text p {
+      color: var(--dark-earth);
+      margin-bottom: 1rem;
+    }
+
+    .is-this-you__text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .is-this-you__image {
+      position: relative;
+    }
+
+    .is-this-you__image img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 2px;
+    }
+
+    .is-this-you__image::before {
+      content: '';
+      position: absolute;
+      inset: -8px -8px auto auto;
+      width: 60%;
+      height: 60%;
+      border-top: 1px solid var(--drift-sand);
+      border-right: 1px solid var(--drift-sand);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* ============================================================
+       WHAT IT IS SECTION
+    ============================================================ */
+    .what-it-is {
+      background-color: var(--walnut);
+      padding: 5.5rem 0;
+    }
+
+    .what-it-is__inner {
+      text-align: center;
+    }
+
+    .what-it-is__inner .label {
+      color: var(--drift-sand);
+      opacity: 0.75;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .what-it-is__inner h2 {
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+
+    .what-it-is__intro {
+      color: rgba(247, 243, 237, 0.82);
+      max-width: 58ch;
+      margin: 0 auto 3rem;
+      font-size: 1.05rem;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      text-align: left;
+    }
+
+    .pillar {
+      background-color: rgba(247, 243, 237, 0.06);
+      border: 1px solid rgba(212, 197, 169, 0.18);
+      border-radius: 3px;
+      padding: 1.75rem;
+    }
+
+    .pillar__number {
+      font-family: var(--font-heading);
+      font-size: 3rem;
+      font-weight: 300;
+      color: rgba(212, 197, 169, 0.3);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .pillar__title {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 1.35rem;
+      color: var(--cream);
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar__body {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: rgba(247, 243, 237, 0.72);
+    }
+
+    /* ============================================================
+       WEEK BY WEEK
+    ============================================================ */
+    .weeks {
+      background-color: var(--cream);
+      padding: 5.5rem 0;
+    }
+
+    .weeks__header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .weeks__header .label {
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .weeks__header h2 {
+      color: var(--walnut);
+    }
+
+    .weeks__header p {
+      color: var(--dark-earth);
+      opacity: 0.75;
+      margin: 1rem auto 0;
+      text-align: center;
+    }
+
+    .weeks__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background-color: var(--drift-sand);
+      border: 1px solid var(--drift-sand);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .week-card {
+      background-color: var(--cream);
+      padding: 2rem 2rem 2rem 1.75rem;
+      position: relative;
+    }
+
+    .week-card::before {
+      content: attr(data-week);
+      position: absolute;
+      top: 1.5rem;
+      right: 1.75rem;
+      font-family: var(--font-heading);
+      font-size: 4rem;
+      font-weight: 300;
+      color: rgba(212, 197, 169, 0.35);
+      line-height: 1;
+    }
+
+    .week-card h4 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 1.3rem;
+      color: var(--walnut);
+      margin-bottom: 0.5rem;
+      padding-right: 3rem;
+    }
+
+    .week-card__label {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .week-card p {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--dark-earth);
+      opacity: 0.8;
+    }
+
+    /* ============================================================
+       AFTER 6 WEEKS
+    ============================================================ */
+    .after {
+      background-color: #EDE8E0;
+      padding: 5.5rem 0;
+    }
+
+    .after__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .after__image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 2px;
+    }
+
+    .after__content .label {
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .after__content h2 {
+      color: var(--walnut);
+      margin-bottom: 1.5rem;
+    }
+
+    .after__quotes {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .after__quote {
+      border-left: 2px solid var(--sage);
+      padding-left: 1.2rem;
+    }
+
+    .after__quote p {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      font-style: italic;
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      color: var(--dark-earth);
+      line-height: 1.6;
+    }
+
+    /* ============================================================
+       ABOUT JACQUI
+    ============================================================ */
+    .about {
+      background-color: var(--walnut);
+      padding: 5.5rem 0;
+    }
+
+    .about__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .about__image-wrap {
+      position: relative;
+    }
+
+    .about__image-wrap img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 2px;
+    }
+
+    .about__badge {
+      position: absolute;
+      bottom: -1rem;
+      right: -1rem;
+      width: 88px;
+      height: 88px;
+      object-fit: contain;
+      border-radius: 50%;
+      background-color: var(--cream);
+      padding: 6px;
+    }
+
+    .about__content .label {
+      color: var(--drift-sand);
+      opacity: 0.7;
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .about__content h2 {
+      color: var(--cream);
+      margin-bottom: 1.25rem;
+    }
+
+    .about__content p {
+      color: rgba(247, 243, 237, 0.8);
+      margin-bottom: 1rem;
+    }
+
+    .about__content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about__cpc {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+      padding: 0.6rem 1rem;
+      border: 1px solid rgba(212, 197, 169, 0.25);
+      border-radius: 2px;
+    }
+
+    .about__cpc img {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+    }
+
+    .about__cpc span {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: var(--drift-sand);
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================================================
+       DETAILS & PRICING
+    ============================================================ */
+    .details {
+      background-color: var(--cream);
+      padding: 5.5rem 0;
+    }
+
+    .details__header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .details__header .label {
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .details__header h2 {
+      color: var(--walnut);
+    }
+
+    .details__grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .details__card {
+      background-color: var(--walnut);
+      border-radius: 3px;
+      padding: 2.5rem;
+      color: var(--cream);
+    }
+
+    .details__price {
+      font-family: var(--font-heading);
+      font-size: 4.5rem;
+      font-weight: 300;
+      color: var(--cream);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+
+    .details__price-label {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 0.88rem;
+      color: var(--drift-sand);
+      margin-bottom: 2rem;
+    }
+
+    .details__list {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    .details__list li {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 0.95rem;
+      color: rgba(247, 243, 237, 0.82);
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(212, 197, 169, 0.12);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .details__list li:last-child {
+      border-bottom: none;
+    }
+
+    .details__list li::before {
+      content: '';
+      display: block;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--sage);
+      flex-shrink: 0;
+      margin-top: 0.52rem;
+    }
+
+    .details__sliding-scale {
+      background-color: rgba(107, 143, 113, 0.15);
+      border: 1px solid rgba(107, 143, 113, 0.3);
+      border-radius: 2px;
+      padding: 1rem 1.25rem;
+    }
+
+    .details__sliding-scale p {
+      font-size: 0.88rem;
+      color: rgba(247, 243, 237, 0.8);
+      line-height: 1.6;
+    }
+
+    .details__sliding-scale strong {
+      color: var(--cream);
+      font-weight: 500;
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .details__dates {
+      background-color: #EDE8E0;
+      border-radius: 3px;
+      padding: 2.5rem;
+    }
+
+    .details__dates h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 1.4rem;
+      color: var(--walnut);
+      margin-bottom: 1.5rem;
+    }
+
+    .date-item {
+      margin-bottom: 1.25rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--drift-sand);
+    }
+
+    .date-item:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .date-item__label {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 0.25rem;
+    }
+
+    .date-item__value {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--walnut);
+    }
+
+    .date-item__note {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 300;
+      color: var(--dark-earth);
+      opacity: 0.7;
+      margin-top: 0.2rem;
+    }
+
+    /* ============================================================
+       CTA SECTION - VIDEO BACKGROUND
+    ============================================================ */
+    .cta-section {
+      position: relative;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: var(--dark-earth);
+    }
+
+    .cta-section__video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .cta-section__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(38,56,47, 0.6) 0%,
+        rgba(38,56,47, 0.72) 100%
+      );
+    }
+
+    .cta-section__content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .cta-section__content .label {
+      color: var(--drift-sand);
+      opacity: 0.75;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .cta-section__content h2 {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+
+    .cta-section__content p {
+      color: rgba(247, 243, 237, 0.78);
+      max-width: 50ch;
+      margin: 0 auto 2.5rem;
+      font-size: 1.05rem;
+    }
+
+    .cta-section__note {
+      margin-top: 1.5rem;
+      font-size: 0.82rem !important;
+      color: rgba(247, 243, 237, 0.5) !important;
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background-color: var(--dark-earth);
+      padding: 3rem 0 2rem;
+      border-top: 1px solid rgba(63,95,80, 0.6);
+    }
+
+    .footer__inner {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 2rem;
+      align-items: end;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(212, 197, 169, 0.1);
+      margin-bottom: 1.75rem;
+    }
+
+    .footer__brand {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      font-size: 1.5rem;
+      color: var(--cream);
+      margin-bottom: 0.25rem;
+    }
+
+    .footer__tagline {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 300;
+      color: var(--drift-sand);
+      opacity: 0.7;
+    }
+
+    .footer__links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .footer__links a {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: rgba(212, 197, 169, 0.6);
+      letter-spacing: 0.04em;
+    }
+
+    .footer__links a:hover {
+      color: var(--drift-sand);
+    }
+
+    .footer__bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .footer__copy {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 300;
+      color: rgba(212, 197, 169, 0.4);
+    }
+
+    .footer__cpc {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer__cpc img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      opacity: 0.7;
+    }
+
+    .footer__cpc span {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 300;
+      color: rgba(212, 197, 169, 0.4);
+    }
+
+    /* ============================================================
+       WATTLE TEXTURE DIVIDER
+    ============================================================ */
+    .wattle-divider {
+      width: 100%;
+      height: 120px;
+      background-image: url('../calmerpathways/wattle-texture.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.18;
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       RESPONSIVE - 600px BREAKPOINT
+    ============================================================ */
+    @media (max-width: 600px) {
+      .section { padding: 3.5rem 0; }
+
+      .nav__brand { font-size: 0.95rem; }
+      .nav__cta { font-size: 0.75rem; padding: 0.4rem 0.85rem; }
+
+      .hero__content {
+        padding: 6rem 1.25rem 3rem;
+      }
+
+      .hero__heading {
+        font-size: 2.6rem;
+      }
+
+      .hero__actions {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero__actions .btn {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+      }
+
+      /* Stack two-col layouts */
+      .is-this-you__inner,
+      .after__inner,
+      .about__inner,
+      .details__grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      /* Image order flip for mobile */
+      .is-this-you__image { order: -1; }
+
+      .is-this-you__image img { height: 280px; }
+      .after__image img { height: 300px; }
+
+      .about__image-wrap {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+
+      .pillars {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .weeks__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .week-card::before {
+        font-size: 3rem;
+      }
+
+      .details__price {
+        font-size: 3.5rem;
+      }
+
+      .footer__inner {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        align-items: start;
+      }
+
+      .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* ============================================================
+       MEDIUM - up to 800px
+    ============================================================ */
+    @media (max-width: 800px) and (min-width: 601px) {
+      .pillars {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .weeks__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about__inner {
+        grid-template-columns: 1fr 2fr;
+        gap: 2.5rem;
+      }
+    }
+
+  </style>
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2261887714671594');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2261887714671594&ev=PageView&noscript=1" alt=""></noscript>
+  <!-- End Meta Pixel -->
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <nav class="nav" id="site-nav" aria-label="Site navigation">
+    <a href="#" class="nav__brand">Whole Woman Collective</a>
+    <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" class="nav__cta" target="_blank" rel="noopener">Book your place</a>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" aria-label="Hero - Edit Your Life programme">
+    <img class="hero__video" src="hero-dorrigo.jpg" alt="" aria-hidden="true" style="object-position: center 40%;" />
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__date-badge" role="note">Next group starts Saturday 29 May 2027</div>
+      <h1 class="hero__heading">
+        Edit Your <em>Life</em>
+      </h1>
+      <p class="hero__sub">
+        A 4 week vision and clarity programme. Four Saturday mornings in a small online group, for women at any age or stage of life.
+      </p>
+      <div class="hero__actions">
+        <a
+          href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective"
+          class="btn btn--primary"
+          target="_blank"
+          rel="noopener"
+          aria-label="Book your place in Edit Your Life"
+        >
+          Book your place
+        </a>
+        <a href="#details" class="btn btn--outline-light">See the details</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       IS THIS YOU
+  ============================================================ -->
+  <section class="is-this-you section" id="is-this-you" aria-labelledby="is-this-you-heading">
+    <div class="container">
+      <div class="is-this-you__inner">
+        <div class="is-this-you__text">
+          <span class="label">When does your season start?</span>
+          <h2 id="is-this-you-heading">A good place to stop and look around</h2>
+          <div class="divider divider--sage"></div>
+          <p>
+            Somewhere in every year, a season ends and another one starts. You don't always notice until you're standing in it.
+          </p>
+          <p>
+            What have you been carrying? What still fits, and what doesn't? What would you like more of before the year runs out?
+          </p>
+          <p>
+            Edit Your Life is some honest space to look at your life as it is right now, and to choose what comes next, at your own pace.
+          </p>
+        </div>
+        <div class="is-this-you__image">
+          <img
+            src="cta-swr-seat.jpg"
+            alt="A wooden seat overlooking the beach at South West Rocks"
+            style="object-position: center 85%;"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       WHAT EDIT YOUR LIFE IS
+  ============================================================ -->
+  <section class="what-it-is section" id="about-program" aria-labelledby="what-it-is-heading">
+    <div class="container">
+      <div class="what-it-is__inner">
+        <span class="label">What this is</span>
+        <h2 id="what-it-is-heading">Edit Your Life</h2>
+        <div class="divider divider--center" style="background-color: rgba(212,197,169,0.3); width: 48px; height: 1px; margin: 1rem auto 1.5rem;"></div>
+        <p class="what-it-is__intro">
+          Four Saturday mornings in a small online group of women. We look honestly at where you are, what matters most to you, and the steps you'd like to take in the months ahead.
+        </p>
+
+        <div class="pillars" role="list">
+          <div class="pillar" role="listitem">
+            <div class="pillar__number" aria-hidden="true">01</div>
+            <div class="pillar__title">An honest look</div>
+            <p class="pillar__body">
+              A gentle look at every part of your life, with no judgement and no pressure to have it all worked out.
+            </p>
+          </div>
+          <div class="pillar" role="listitem">
+            <div class="pillar__number" aria-hidden="true">02</div>
+            <div class="pillar__title">Small group, held space</div>
+            <p class="pillar__body">
+              Up to ten women, on Zoom. Enough space to think, and enough connection to feel seen. Jacqui holds the room.
+            </p>
+          </div>
+          <div class="pillar" role="listitem">
+            <div class="pillar__number" aria-hidden="true">03</div>
+            <div class="pillar__title">Your life, your pace</div>
+            <p class="pillar__body">
+              Your life, your capacity, your season. The steps you choose are yours, sized for the life you have right now.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       WEEK BY WEEK
+  ============================================================ -->
+  <section class="weeks section" id="what-youll-experience" aria-labelledby="weeks-heading">
+    <div class="container">
+      <div class="weeks__header">
+        <span class="label">What to expect</span>
+        <h2 id="weeks-heading">Four weeks, at your pace</h2>
+        <p>
+          Each week builds gently on the one before. There's no rush, and no pressure to be anywhere but where you are.
+        </p>
+      </div>
+
+      <div class="weeks__grid" role="list">
+        <article class="week-card" data-week="1" role="listitem">
+          <span class="week-card__label">Week One</span>
+          <h4>Where am I?</h4>
+          <p>
+            A gentle look at every part of your life, and how each one feels right now.
+          </p>
+        </article>
+
+        <article class="week-card" data-week="2" role="listitem">
+          <span class="week-card__label">Week Two</span>
+          <h4>What matters most to me?</h4>
+          <p>
+            What you care about most, put into your own words.
+          </p>
+        </article>
+
+        <article class="week-card" data-week="3" role="listitem">
+          <span class="week-card__label">Week Three</span>
+          <h4>Where am I going?</h4>
+          <p>
+            Gratitude, intention and the goals that feel like yours.
+          </p>
+        </article>
+
+        <article class="week-card" data-week="4" role="listitem">
+          <span class="week-card__label">Week Four</span>
+          <h4>My next steps</h4>
+          <p>
+            Small steps, the support around you, a steady plan, and a monthly balance check with yourself.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       AFTER 6 WEEKS
+  ============================================================ -->
+  <section class="after section" id="after" aria-labelledby="after-heading">
+    <div class="container">
+      <div class="after__inner">
+        <div class="after__image">
+          <img
+            src="photo-jacqui-sunset.jpg"
+            alt="Jacqui smiling by the water at sunset"
+            style="object-position: center 70%;"
+            loading="lazy"
+          />
+        </div>
+        <div class="after__content">
+          <span class="label">What you take with you</span>
+          <h2 id="after-heading">Something to come back to, every season</h2>
+          <div class="divider divider--sage"></div>
+
+          <div class="after__quotes" role="list" aria-label="What you take with you">
+            <blockquote class="after__quote" role="listitem">
+              <p>A clearer sense of where you are now, in your own words.</p>
+            </blockquote>
+            <blockquote class="after__quote" role="listitem">
+              <p>What matters most to you, written down so you can come back to it.</p>
+            </blockquote>
+            <blockquote class="after__quote" role="listitem">
+              <p>Small steps for the months ahead, chosen by you.</p>
+            </blockquote>
+            <blockquote class="after__quote" role="listitem">
+              <p>A free 30-minute check-in with Jacqui, one month after the group finishes.</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT JACQUI
+  ============================================================ -->
+  <section class="about section" id="about-jacqui" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__image-wrap">
+          <img
+            src="photo-jacqui-1.jpg"
+            alt="Jacqui McGregor - warm, grounded, real"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about__content">
+          <span class="label">Your guide</span>
+          <h2 id="about-heading">Hi, I'm Jacqui.</h2>
+          <div class="divider" style="background-color: rgba(212,197,169,0.3);"></div>
+          <p>
+            I'm a Certified Practising Counsellor and an ICF Professional Certified Coach.
+          </p>
+          <p>
+            I've edited my own life for nine years. Every year I sit down and look at what I'm carrying, what no longer fits, and what I'd like more of. Edit Your Life is that practice, shaped by my counselling and coaching training.
+          </p>
+          <p>
+            I work with what's real, with what's actually happening for you. Nothing is too small, too messy or too much.
+          </p>
+          <div class="about__cpc" role="note" aria-label="Certified Practising Counsellor and ICF Member">
+            <img src="cpc-badge.png" alt="" aria-hidden="true" />
+            <img src="icf-member-badge.png" alt="" aria-hidden="true" />
+            <span>Certified Practising Counsellor &nbsp;&middot;&nbsp; ICF Member</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       DETAILS & PRICING
+  ============================================================ -->
+  <section class="details section" id="details" aria-labelledby="details-heading">
+    <div class="container">
+      <div class="details__header">
+        <span class="label">The details</span>
+        <h2 id="details-heading">What's included and when</h2>
+      </div>
+
+      <div class="details__grid">
+        <div class="details__card">
+          <div class="details__price" aria-label="Price: $295">$295</div>
+          <p class="details__price-label">4-week group programme</p>
+
+          <ul class="details__list" aria-label="Programme inclusions">
+            <li>4 live group sessions on Zoom, 1.5 hours each</li>
+            <li>A small group of up to 10 women</li>
+            <li>A workbook to keep</li>
+            <li>A free 30-minute check-in one month after</li>
+          </ul>
+
+        </div>
+
+        <div class="details__dates">
+          <h3>Next group</h3>
+
+          <div class="date-item">
+            <div class="date-item__label">Dates</div>
+            <div class="date-item__value">29 May - 19 June 2027</div>
+            <div class="date-item__note">Four Saturday mornings</div>
+          </div>
+
+          <div class="date-item">
+            <div class="date-item__label">Time</div>
+            <div class="date-item__value">10 - 11:30am Brisbane time</div>
+            <div class="date-item__note">Online via Zoom</div>
+          </div>
+
+          <div class="date-item">
+            <div class="date-item__label">Format</div>
+            <div class="date-item__value">Small group via Zoom</div>
+            <div class="date-item__note">From wherever you are - your couch is fine</div>
+          </div>
+
+          <div class="date-item">
+            <div class="date-item__label">Booking</div>
+            <div class="date-item__value">Zanda Health portal</div>
+            <div class="date-item__note">Secure online booking - The Whole Woman Collective</div>
+          </div>
+
+          <div style="margin-top: 1.75rem;">
+            <a
+              href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener"
+              style="width: 100%; text-align: center; display: block;"
+              aria-label="Book your place in Edit Your Life"
+            >
+              Book your place
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CTA - VIDEO BACKGROUND
+  ============================================================ -->
+  <section class="cta-section" id="book" aria-labelledby="cta-heading">
+    <img class="cta-section__video" src="coast-sparkling-sea.jpg" alt="" aria-hidden="true" style="object-position: center 60%;" />
+    <div class="cta-section__overlay" aria-hidden="true"></div>
+
+    <div class="cta-section__content">
+      <h2 id="cta-heading" style="margin-bottom: 2.5rem;">When does your season start?</h2>
+      <a
+        href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective"
+        class="btn btn--primary"
+        target="_blank"
+        rel="noopener"
+        aria-label="Book your place in Edit Your Life via Zanda Health"
+      >
+        Book your place - $295
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand">The Whole Woman Collective</div>
+          <div class="footer__tagline">One step at a time.</div>
+        </div>
+        <nav class="footer__links" aria-label="Footer links">
+          <a href="https://thewholewomancollective.com.au" target="_blank" rel="noopener">thewholewomancollective.com.au</a>
+          <a href="https://www.instagram.com/thewholewomancollective.au" target="_blank" rel="noopener">@thewholewomancollective.au</a>
+          <a href="mailto:info@thewholewomancollective.com.au">info@thewholewomancollective.com.au</a>
+          <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener">Book now</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 The Whole Woman Collective. All rights reserved.</p>
+        <div class="footer__cpc" role="note" aria-label="Certified Practising Counsellor and ICF Member">
+          <img src="cpc-badge.png" alt="CPC badge" />
+          <img src="icf-member-badge.png" alt="ICF Member badge" />
+          <span>Certified Practising Counsellor &nbsp;&middot;&nbsp; ICF Member</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JS - NAV SCROLL STATE
+  ============================================================ -->
+  <script>
+    (function () {
+      var nav = document.getElementById('site-nav');
+      if (!nav) return;
+
+      function onScroll() {
+        if (window.scrollY > 60) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    /* Video autoplay fallback for Safari/iOS */
+    (function () {
+      var videos = document.querySelectorAll('video[autoplay]');
+      function forcePlay() {
+        videos.forEach(function (v) {
+          v.muted = true;
+          v.setAttribute('muted', '');
+          v.setAttribute('playsinline', '');
+          v.play().catch(function () {});
+        });
+      }
+      forcePlay();
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) forcePlay();
+      });
+      window.addEventListener('scroll', function once() {
+        forcePlay();
+        window.removeEventListener('scroll', once);
+      }, { passive: true });
+      window.addEventListener('touchstart', function once() {
+        forcePlay();
+        window.removeEventListener('touchstart', once);
+      }, { passive: true });
+      window.addEventListener('click', function once() {
+        forcePlay();
+        window.removeEventListener('click', once);
+      });
+    })();
+  </script>
+
+</body>
+</html>

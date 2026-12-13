@@ -14,15 +14,15 @@
        CSS VARIABLES
     ============================================================ */
     :root {
-      --walnut: #4A3728;
+      --walnut: #3F5F50;
       --cedar: #6B8F71;
       --gold: #4A7A5A;
       --linen: #F7F3ED;
-      --earth: #2D2418;
+      --earth: #26382F;
       --drift: #D4C5A9;
       --white: #ffffff;
-      --shadow-rest: 0 2px 16px rgba(45,36,24,0.06);
-      --shadow-hover: 0 6px 28px rgba(74,55,40,0.12);
+      --shadow-rest: 0 2px 16px rgba(38,56,47,0.06);
+      --shadow-hover: 0 6px 28px rgba(63,95,80,0.12);
       --ease: cubic-bezier(0.16, 1, 0.3, 1);
       --max-w: 1440px;
       --max-content: 1280px;
@@ -258,7 +258,7 @@
       background: rgba(247,243,237,0.96);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      box-shadow: 0 1px 20px rgba(45,36,24,0.07);
+      box-shadow: 0 1px 20px rgba(38,56,47,0.07);
       padding: 14px 0;
     }
     .nav-inner {
@@ -309,7 +309,7 @@
       font-size: 0.73rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--earth);
+      color: var(--linen);
       background: var(--gold);
       padding: 10px 22px;
       border-radius: 4px;
@@ -369,7 +369,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--earth);
+      color: var(--linen);
       background: var(--gold);
       padding: 14px 32px;
       border-radius: 4px;
@@ -408,7 +408,7 @@
       display: flex;
       align-items: center;
       overflow: hidden;
-      background: url('wattle-hero.jpg') center center / cover no-repeat;
+      background: url('hero-eagleby.jpg') center center / cover no-repeat;
     }
     .hero-bg {
       position: absolute;
@@ -430,15 +430,15 @@
       inset: 0;
       background: linear-gradient(
         175deg,
-        rgba(45,36,24,0.72) 0%,
-        rgba(74,55,40,0.60) 50%,
-        rgba(45,36,24,0.75) 100%
+        rgba(38,56,47,0.72) 0%,
+        rgba(63,95,80,0.60) 50%,
+        rgba(38,56,47,0.75) 100%
       );
     }
     .hero-vignette {
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at center, transparent 50%, rgba(22,16,9,0.5) 100%);
+      background: radial-gradient(ellipse at center, transparent 50%, rgba(22,33,28,0.5) 100%);
     }
 
     /* Ghost watermark */
@@ -547,7 +547,7 @@
       font-size: 0.76rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--earth);
+      color: var(--linen);
       background: var(--gold);
       padding: 15px 32px;
       border-radius: 4px;
@@ -642,7 +642,7 @@
       font-family: 'Cormorant Garamond', serif;
       font-weight: 300;
       font-size: 18vw;
-      color: rgba(74,55,40,0.03);
+      color: rgba(63,95,80,0.03);
       top: 50%;
       left: -2vw;
       transform: translateY(-50%);
@@ -722,7 +722,7 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      box-shadow: 0 8px 32px rgba(45,36,24,0.2);
+      box-shadow: 0 8px 32px rgba(38,56,47,0.2);
     }
     .badge-num {
       font-family: 'Cormorant Garamond', serif;
@@ -964,7 +964,7 @@
       gap: 8px;
       transition: gap 0.3s, color 0.3s;
     }
-    .service-card.featured .service-link { color: var(--gold); }
+    .service-card.featured .service-link { color: var(--drift); }
     .service-link:hover { gap: 14px; color: var(--walnut); }
     .service-card.featured .service-link:hover { color: var(--linen); }
 
@@ -1008,7 +1008,7 @@
     .mood-break-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(45,36,24,0.35);
+      background: rgba(38,56,47,0.55);
     }
     .mood-break-content {
       position: relative;
@@ -1022,8 +1022,8 @@
       font-size: 0.65rem;
       letter-spacing: 0.3em;
       text-transform: uppercase;
-      color: var(--gold);
-      opacity: 0.8;
+      color: var(--drift);
+      opacity: 0.9;
       margin-bottom: 20px;
       display: block;
     }
@@ -1037,7 +1037,7 @@
     }
     .mood-break-quote em {
       font-style: normal;
-      color: var(--gold);
+      color: var(--drift);
     }
     .mood-divider-wrap {
       margin: 24px auto;
@@ -1089,7 +1089,7 @@
       max-width: 860px;
       margin: 0 auto;
     }
-    .words-label { color: var(--gold); margin-bottom: 48px; display: block; }
+    .words-label { color: var(--drift); margin-bottom: 48px; display: block; }
 
     /* Rotator */
     .quote-rotator {
@@ -1166,9 +1166,9 @@
     .cta-bg {
       position: absolute;
       inset: 0;
-      background-image: url('wattle-texture.jpg');
+      background-image: url('cta-lennox.jpg');
       background-size: cover;
-      background-position: center center;
+      background-position: center 80%;
       transform: scale(1.05);
     }
     .cta-overlay {
@@ -1177,7 +1177,7 @@
       background: linear-gradient(
         135deg,
         rgba(45,74,62,0.75) 0%,
-        rgba(45,36,24,0.60) 100%
+        rgba(38,56,47,0.60) 100%
       );
     }
     .cta-orb-1 {
@@ -1198,7 +1198,7 @@
       max-width: 700px;
       margin: 0 auto;
     }
-    .cta-label { color: var(--gold); margin-bottom: 28px; display: block; }
+    .cta-label { color: var(--drift); margin-bottom: 28px; display: block; }
     .cta-heading {
       font-family: 'Cormorant Garamond', serif;
       font-weight: 400;
@@ -1238,13 +1238,13 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--earth);
+      color: var(--linen);
       background: var(--gold);
       padding: 18px 40px;
       border-radius: 4px;
       transition: all 0.35s var(--ease);
     }
-    .btn-cta-primary:hover { background: var(--linen); transform: translateY(-3px); }
+    .btn-cta-primary:hover { background: var(--linen); color: var(--earth); transform: translateY(-3px); }
     .btn-cta-outline {
       display: inline-flex;
       align-items: center;
@@ -1319,7 +1319,7 @@
     }
     .contact-link-item:hover .contact-icon {
       background: var(--gold);
-      color: var(--earth);
+      color: var(--linen);
     }
     .contact-link-text {
       font-family: 'Work Sans', sans-serif;
@@ -1374,7 +1374,7 @@
       font-size: 0.73rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--earth);
+      color: var(--linen);
       background: var(--gold);
       padding: 14px 28px;
       border-radius: 4px;
@@ -1401,8 +1401,8 @@
     .gallery-item img {
       width: 100%;
       height: 100%;
-      object-fit: contain;
-      object-position: center top;
+      object-fit: cover;
+      object-position: center center;
       background-color: var(--linen);
       transition: transform 0.8s var(--ease);
       display: block;
@@ -1411,10 +1411,10 @@
     .gallery-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(45,36,24,0.15);
+      background: rgba(38,56,47,0.15);
       transition: background 0.4s;
     }
-    .gallery-item:hover .gallery-overlay { background: rgba(45,36,24,0); }
+    .gallery-item:hover .gallery-overlay { background: rgba(38,56,47,0); }
     @media (max-width: 600px) {
       #gallery { grid-template-columns: 1fr 1fr; height: 220px; }
       .gallery-item:last-child { display: none; }
@@ -1598,7 +1598,7 @@
     <li><a href="#words" onclick="closeMobileMenu()">Philosophy</a></li>
     <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
   </ul>
-  <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="mobile-cta">Book a Session</a>
+  <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="mobile-cta">Book a Session</a>
 </div>
 
 <!-- ============================================================
@@ -1617,7 +1617,7 @@
       <li><a href="#words">Philosophy</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="nav-cta">Book a Session</a>
+    <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="nav-cta">Book a Session</a>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
       <span></span>
       <span></span>
@@ -1630,10 +1630,8 @@
      HERO
 ============================================================ -->
 <section id="hero" aria-label="Hero">
-  <!-- Video background -->
-  <video class="hero-bg" id="hero-bg" autoplay muted loop playsinline preload="auto" disableRemotePlayback webkit-playsinline style="object-fit:cover;">
-    <source src="video-wattle-landscape.mp4" type="video/mp4">
-  </video>
+  <!-- Photo background: Eagleby river and mangroves -->
+  <img class="hero-bg" id="hero-bg" src="hero-eagleby.jpg" alt="" fetchpriority="high">
   <div class="hero-overlay"></div>
   <div class="hero-vignette"></div>
 
@@ -1663,7 +1661,7 @@
       <p class="hero-tagline">Come home to yourself.</p>
 
       <div class="hero-cta-wrap">
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="btn-primary">
           Book a Session
           <svg width="14" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1733,7 +1731,7 @@
         </h2>
 
         <p class="about-body reveal delay-3">
-          Jacqui McGregor knows what it is to carry more than your share. As a counsellor, coach, and carer herself, she has spent years learning how to create real, lasting change - not through force or willpower, but through compassion, understanding, and practical tools that actually stick.
+          Jacqui McGregor is a counsellor and coach who knows the caring role from the inside. She brings compassion, understanding and practical tools to try, one step at a time.
         </p>
 
         <div class="about-pullquote reveal delay-4">
@@ -1741,7 +1739,7 @@
         </div>
 
         <p class="about-body reveal delay-5">
-          Her practice is built on a simple truth - and a deep respect for each person's own wisdom. Jacqui works with women at any age or stage of life who are navigating exhaustion and overwhelm. Every session is grounded in lived experience, mind-body awareness, and genuine care.
+          Her practice is built on a simple truth - and a deep respect for each person's own wisdom. Jacqui has spent almost five years coaching women and carers, and supports women at any age or stage of life. She works body first, at a calm and steady pace.
         </p>
 
         <!-- Stats -->
@@ -1751,8 +1749,8 @@
             <div class="stat-label">Years in<br>Practice</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num" style="font-size: 1.5rem; padding-top: 6px; line-height: 1.2;">Online<br><span style="color: var(--gold);">&amp;</span></div>
-            <div class="stat-label">In-Person<br>Available</div>
+            <div class="stat-num" style="font-size: 1.5rem; padding-top: 6px; line-height: 1.2;">Online</div>
+            <div class="stat-label">Australia<br>and Worldwide</div>
           </div>
           <div class="stat-item">
             <div class="stat-num" style="font-size: 1.5rem; padding-top: 6px; line-height: 1.2;">Women</div>
@@ -1805,9 +1803,9 @@
         </div>
         <h3 class="service-name">Individual Counselling</h3>
         <p class="service-desc">
-          A safe, warm space to unpack what has happened in the past, or to work through what you are dealing with right now. One-on-one, at your pace, with someone who listens.
+          A safe, confidential space to understand yourself better, unpack the past, or work through what you are dealing with right now. We work together, one-on-one, at your pace.
         </p>
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
           <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1825,9 +1823,9 @@
         </div>
         <h3 class="service-name">Individual Coaching</h3>
         <p class="service-desc">
-          Looking forward from where you are right now. Together we explore what you want out of life, work out your direction, and map the steps that can help you get there.
+          A partnership where you lead. Together we explore where you are right now, where you want to be and how you'll get there. One step at a time.
         </p>
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
           <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1845,9 +1843,9 @@
         </div>
         <h3 class="service-name">Support for Carers</h3>
         <p class="service-desc">
-          For women caring for a family member or partner. Time that is yours, to set down what you carry, look after your own wellbeing, and find ways to settle when it all feels like too much.
+          For women caring for a family member or friend living with disability, illness, mental ill-health or ageing. This is time just for you, to set down what you are carrying and look after your own wellbeing.
         </p>
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
           <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1865,9 +1863,9 @@
         </div>
         <h3 class="service-name">Online Services</h3>
         <p class="service-desc">
-          Sessions by secure video, wherever you are in Australia or around the world. The same warmth and depth, from your own space.
+          Sessions by secure video, wherever you are in Australia or around the world. The same warmth and depth, made to fit around a full life.
         </p>
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="service-link">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="service-link">
           Book Now
           <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1888,8 +1886,8 @@
         <div class="service-card featured reveal delay-1">
           <h3 class="service-name" style="font-size: 1.8rem;">Calmer Pathways</h3>
           <p class="service-desc">Learn what stress does to your body, and ways you can settle it.</p>
-          <a href="#contact" class="service-link">
-            Enquire
+          <a href="/calmerpathways/" class="service-link">
+            Find out more
             <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -1898,8 +1896,8 @@
         <div class="service-card featured reveal delay-2">
           <h3 class="service-name" style="font-size: 1.8rem;">Edit Your Life</h3>
           <p class="service-desc">A 4 week vision and clarity programme.</p>
-          <a href="#contact" class="service-link">
-            Enquire
+          <a href="/edit-your-life/" class="service-link">
+            Find out more
             <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -1914,9 +1912,7 @@
      MOOD BREAK
 ============================================================ -->
 <div id="mood-break" aria-hidden="true">
-  <video class="mood-break-bg" id="mood-break-bg" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;">
-    <source src="video-shores.mp4" type="video/mp4">
-  </video>
+  <img class="mood-break-bg" id="mood-break-bg" src="mood-smokey-cape.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
   <div class="mood-break-overlay"></div>
   <div class="mood-break-content">
     <span class="mood-break-label">Whole Woman Collective</span>
@@ -1926,7 +1922,7 @@
       <span class="d-line" style="background: rgba(196,168,126,0.4);"></span>
     </div>
     <blockquote class="mood-break-quote">
-      Practical tools. <em>Lasting change.</em>
+      Practical tools. <em>One step at a time.</em>
     </blockquote>
   </div>
 </div>
@@ -1958,7 +1954,7 @@
         <div class="quote-slide" role="region" aria-label="Quote 2">
           <div class="quote-mark" aria-hidden="true">&ldquo;</div>
           <p class="quote-text">
-            Real, lasting change is not built through force or willpower. It is built through compassion, understanding, and tools that actually stick.
+            Gentle change can grow from compassion, understanding, and small practical steps, taken one at a time.
           </p>
           <span class="quote-author">Jacqui McGregor, Founder</span>
         </div>
@@ -2002,14 +1998,14 @@
         <span class="d-line"></span>
       </div>
       <h2 id="cta-heading" class="cta-heading reveal delay-2">
-        You deserve to feel <em>at home</em><br>
-        in your own life.
+        You are <em>more</em> than all<br>
+        the roles you carry.
       </h2>
       <p class="cta-sub reveal delay-3">
-        When you are ready to put yourself first, Jacqui is here. Sessions available online across Australia and in-person.
+        Sessions available online across Australia and around the world.
       </p>
       <div class="cta-btn-wrap reveal delay-4">
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="btn-cta-primary">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="btn-cta-primary">
           Book Your First Session
           <svg width="14" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -2041,27 +2037,27 @@
 
         <div class="contact-links reveal delay-3">
 
-          <a href="mailto:info@jmwellbeing.com.au" class="contact-link-item">
+          <a href="mailto:info@thewholewomancollective.com.au" class="contact-link-item">
             <div class="contact-icon" aria-hidden="true">
               <svg width="18" height="14" viewBox="0 0 18 14" fill="none"><rect x="1" y="1" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M1 3l8 5 8-5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
             </div>
             <div class="contact-link-text">
               <strong>Email</strong>
-              info@jmwellbeing.com.au
+              info@thewholewomancollective.com.au
             </div>
           </a>
 
-          <a href="https://www.instagram.com/jmwellbeing" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+          <a href="https://www.instagram.com/thewholewomancollective.au" target="_blank" rel="noopener noreferrer" class="contact-link-item">
             <div class="contact-icon" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1" y="1" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.3"/><circle cx="9" cy="9" r="4" stroke="currentColor" stroke-width="1.3"/><circle cx="14" cy="4" r="1" fill="currentColor"/></svg>
             </div>
             <div class="contact-link-text">
               <strong>Instagram</strong>
-              @jmwellbeing
+              @thewholewomancollective.au
             </div>
           </a>
 
-          <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+          <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="contact-link-item">
             <div class="contact-icon" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M6 4V3a3 3 0 016 0v1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="9" cy="10" r="1.5" stroke="currentColor" stroke-width="1.3"/></svg>
             </div>
@@ -2090,7 +2086,7 @@
         <div class="info-block">
           <div class="info-block-label">How sessions work</div>
           <div class="info-block-content">
-            Sessions are available online across Australia via secure video. In-person availability may vary - please enquire via the booking portal.
+            Sessions are available online via secure video, wherever you are.
           </div>
         </div>
 
@@ -2108,7 +2104,7 @@
           </div>
         </div>
 
-        <a href="https://clientportal.zandahealth.com/clientportal/jmwellbeing" target="_blank" rel="noopener noreferrer" class="contact-book-btn">
+        <a href="https://clientportal.zandahealth.com/clientportal/thewholewomancollective" target="_blank" rel="noopener noreferrer" class="contact-book-btn">
           Open Booking Portal
           <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 4h10M7 1l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -2123,17 +2119,15 @@
 ============================================================ -->
 <div id="gallery" aria-hidden="true">
   <div class="gallery-item">
-    <img src="mood-hydrangea.jpg" alt="" loading="lazy">
+    <img src="gallery-sunflower.jpg" alt="" loading="lazy" style="object-position:center 47%;">
     <div class="gallery-overlay"></div>
   </div>
   <div class="gallery-item">
-    <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;">
-      <source src="video-boab.mp4" type="video/mp4">
-    </video>
+    <img src="gallery-bush-path.jpg" alt="" loading="lazy" style="object-position:center 55%;">
     <div class="gallery-overlay"></div>
   </div>
   <div class="gallery-item">
-    <img src="mood-wellness.jpg" alt="" loading="lazy">
+    <img src="gallery-white-flowers.jpg" alt="" loading="lazy" style="object-position:center 60%;">
     <div class="gallery-overlay"></div>
   </div>
 </div>
@@ -2149,10 +2143,11 @@
     <p class="footer-tagline">Come home to yourself.</p>
     <div class="footer-copy">
       &copy; 2026 Whole Woman Collective &nbsp;&middot;&nbsp; Founded by Jacqui McGregor<br>
-      <a href="mailto:info@jmwellbeing.com.au">info@jmwellbeing.com.au</a>
+      <a href="mailto:info@thewholewomancollective.com.au">info@thewholewomancollective.com.au</a>
     </div>
     <div class="footer-credentials">
       <img src="cpc-badge.png" alt="Certified Practising Counsellor">
+      <img src="icf-member-badge.png" alt="ICF Member, International Coaching Federation">
       <p>Certified Practising Counsellor<br>ICF PCC Level Coach | PACFA #21402</p>
     </div>
   </div>

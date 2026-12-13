@@ -50,7 +50,7 @@ Jacqui has connected two connectors to her Claude account in the browser (claude
 - Business name: Whole Woman Collective. Jacqui McGregor is the founder. The name is set in text. There is no logo image.
 - Tagline: Come home to yourself.
 - Fonts: Cormorant Garamond for headings, Work Sans for reading text.
-- Colours and texture: read `brand-board/index.html`. It holds three colour sets (A, B and C) with their colour codes, and shows how her own sand and sea photos sit behind colour so nothing looks flat. Use the set Jacqui has chosen. If she has not chosen, ask her.
+- Colours and texture: read `brand-board/index.html`. It shows the colours, photos and words as they are on the website (updated 13 Dec 2026): deep greens (#26382F, #3F5F50, #4A7A5A, #6B8F71), drift sand #D4C5A9, stone #EDE8E0 and warm linen #F7F3ED. Jacqui chose this scheme (Option A, River and Linen) on 13 Dec 2026. Buttons are Forest #4A7A5A with Warm Linen writing, never dark writing. Options B and C on the board are not chosen.
 - Readability: dark text on yellow. Never yellow text on a light background. For orange buttons or small orange text use the deeper orange from the board.
 - Feel: calm, nature, earth, room to breathe.
 
